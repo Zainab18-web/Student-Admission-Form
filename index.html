@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form</title>
+</head>
+<body style="background-color:#f8f8f8; font-family:Arial, sans-serif; color:#000; text-align:center;">
+
+    <h1 style="color:#111;">Student Admission Form</h1>
+    <hr style="width:60%; border:1px solid black;">
+
+    <form style="background-color:#fff; display:inline-block; text-align:left; padding:30px; border:2px solid #000; border-radius:10px; width:400px;">
+
+        <h3 style="text-align:center; border-bottom:1px solid black; padding-bottom:5px;">Personal Information</h3>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="Full Name" placeholder="Full Name" size="40" required><br><br>
+
+        <label>Father's Name:</label><br>
+        <input type="text" name="Father's Name" placeholder="Father's Name" size="40" required><br><br>
+
+        <label>Date Of Birth:</label><br>
+        <input type="date" name="Date Of Birth" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="Gender" value="Male"> Male
+        <input type="radio" name="Gender" value="Female"> Female
+        <input type="radio" name="Gender" value="Other"> Other
+        <br><br>
+
+        <label>Contact Number:</label><br>
+        <input type="tel" name="Contact Number" placeholder="03xx-xxxxxxx" size="40" required><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" placeholder="example@gmail.com" size="40" required><br><br>
+
+        <h3 style="text-align:center; border-bottom:1px solid black; padding-bottom:5px;">Address Details</h3>
+
+        <label>Permanent Address:</label><br>
+        <textarea name="address" rows="5" cols="40" placeholder="Your full address here"></textarea><br><br>
+
+        <label>City:</label><br>
+        <input type="text" name="City" placeholder="City" size="40"><br><br>
+
+        <label>Country:</label><br>
+        <input type="text" name="Country" placeholder="Country" size="40"><br><br>
+
+        <h3 style="text-align:center; border-bottom:1px solid black; padding-bottom:5px;">Educational Information</h3>
+
+        <label>Last Qualification:</label><br>
+        <select name="Qualification" style="width:100%;">
+            <option value="Matric">Matric</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Bachelor's">Bachelor's</option>
+            <option value="Master's">Master's</option>
+        </select><br><br>
+
+        <label>School/College Name:</label><br>
+        <input type="text" name="school" placeholder="Enter institution name" size="40"><br><br>
+
+        <label>Marks Obtained:</label><br>
+        <input type="number" name="marks" placeholder="e.g. 750"><br><br>
+
+        <label>Total Marks:</label><br>
+        <input type="number" name="totalmarks" placeholder="e.g. 1100"><br><br>
+
+        <label>Program You Want to Enroll In:</label><br>
+        <select name="course" style="width:100%;">
+            <option value="computer_science">Computer Science</option>
+            <option value="business_admin">Business Administration</option>
+            <option value="english_lit">English Literature</option>
+            <option value="graphic_design">Graphic Design</option>
+        </select><br><br>
+
+        <label>Preferred Study Mode:</label><br>
+        <input type="radio" name="mode" value="online"> Online
+        <input type="radio" name="mode" value="oncampus"> On-Campus
+        <br><br>
+
+        <h3 style="text-align:center; border-bottom:1px solid black; padding-bottom:5px;">Documents Upload</h3>
+
+        <label>Upload Recent Photograph:</label><br>
+        <input type="file" name="photo" accept="image/*"><br><br>
+
+        <label>Upload Previous Marksheet:</label><br>
+        <input type="file" name="marksheet"><br><br>
+
+        <input type="checkbox" name="agree" required> I confirm that the information provided is correct.<br><br>
+
+        <input type="image" src="./—Pngtree—submit icon glossy_13597826 (1).png" alt="submit button" width="90" height="90" style="display:block; margin:auto;">
+    </form>
+
+    <hr style="width:60%; border:1px solid black;">
+    <p style="text-align:center;">Thank you for submitting your admission form. Our team will contact you soon.</p>
+
+</body>
+</html>
